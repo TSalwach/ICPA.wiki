@@ -1,0 +1,5 @@
+![Current and Voltage plots](https://github.com/TSalwach/ICPA/blob/master/screenshot/1.png)
+![Current and Voltage plots](https://github.com/TSalwach/ICPA/blob/master/screenshot/2.png)
+![Current and Voltage plots](https://github.com/TSalwach/ICPA/blob/master/screenshot/3.png)
+![Current and Voltage plots](https://github.com/TSalwach/ICPA/blob/master/screenshot/4.png)
+![Current and Voltage plots](https://github.com/TSalwach/ICPA/blob/master/screenshot/5.png)
