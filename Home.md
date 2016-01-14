@@ -12,6 +12,7 @@ It measures voltages and currents, about 555 samples for each sine wave period o
 As simple as it can be...
 I have some years of experience on systems integration. It's built with minimum code, but various tools. 
 It can be interesting project for You as it show how to "connect things easily".
+Requires almost none electronic skills. 
 
 
 [[Documentation]]
