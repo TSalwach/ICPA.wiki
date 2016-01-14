@@ -18,7 +18,9 @@ You only need to find ADC DMA example and exchange those few lines of code.
 
 Nucleo boards are cheap and have also nice feature - build in ST Link programmer. Connected to Raspberry gives You ability to flash MCU from command line in a very simple way:
 `mount /dev/sda /mnt
+
 cp icpa.bin /mnt
+
 umount /mnt`
 
 
