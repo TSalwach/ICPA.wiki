@@ -13,6 +13,8 @@ It is very simple with use of oscilloscope.
 I was using this one - made from $30 [ST evaluation kit](http://www.st.com/web/catalog/tools/FM116/SC959/SS1532/PF259090)
 [STM32F429 DISCO Oscilloscope](http://mikrocontroller.bplaced.net/wordpress/?page_id=3290)
 
+![](https://github.com/TSalwach/ICPA/blob/master/photo/2.jpg)
+
 ### Voltage
 "Voltage" transformers were also from same bucket, but from three other meters. I've placed them in custom made box, and carefully connected mains voltage side. On secondary they have two windings each. I've connected to SELV one.
 ![](https://github.com/TSalwach/ICPA/blob/master/photo/3.jpg)
@@ -23,6 +25,6 @@ DC offset circuit is made from two 10k resistors and a 100uF capacitor.
 
 All white-color wires are "common", orange are phase 1, green phase 2 and blue phase 3
 
-Simplest circuit possible...Electronics engineers would not like it...
+Simplest circuit possible...Electronics engineer would not like it...
 
-
+![](https://github.com/TSalwach/ICPA/blob/master/photo/4.jpg)
