@@ -28,7 +28,7 @@ I was using this one - made from $30 [ST evaluation kit](http://www.st.com/web/c
 MCU has 3,3V supply and analog reference. All signals must be within this range. This is done using only burden resistors on current transformer (100 Ohm), and voltage divider on voltage transformers (220 Ohm, 2.2 kOhm).
 DC offset circuit is made from two 10k resistors and a 100uF capacitor.
 
-All white-color wires are "common", orange are phase 1, green phase 2 and blue phase 3
+At transformers all white-color wires are "common", orange are phase 1, green phase 2 and blue phase 3
 
 Simplest circuit possible...Electronics engineer would not like it...
 
