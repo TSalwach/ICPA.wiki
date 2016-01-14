@@ -1,5 +1,8 @@
 [[Hardware]]
 ## Transformers
+Unlike many commercial products this one measures voltages of all three phases. 
+Normally it is not needed as they differ only slightly. 
+
 ### Current
 I've bought a bucket of electronic junk on auction site ($5).
 ![](https://github.com/TSalwach/ICPA/blob/master/photo/bucket.jpg)
