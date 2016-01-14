@@ -1,0 +1,28 @@
+[[Hardware]]
+## Transformers
+### Current
+I've bought a bucket of electronic junk on auction site ($5).
+![](https://github.com/TSalwach/ICPA/blob/master/photo/bucket.jpg)
+
+I literally cut off current transformers from one:
+![](https://github.com/TSalwach/ICPA/blob/master/photo/ct_cutoff.jpg)
+
+Choosing one You should check documentation for maximum current it can handle, and current ratio. 
+I don't have such data for mine, but after some experiments I've found correct value for burden resistors.
+It is very simple with use of oscilloscope.
+I was using this one - made from $30 [ST evaluation kit](http://www.st.com/web/catalog/tools/FM116/SC959/SS1532/PF259090)
+[STM32F429 DISCO Oscilloscope](http://mikrocontroller.bplaced.net/wordpress/?page_id=3290)
+
+### Voltage
+"Voltage" transformers were also from same bucket, but from three other meters. I've placed them in custom made box, and carefully connected mains voltage side. On secondary they have two windings each. I've connected to SELV one.
+![](https://github.com/TSalwach/ICPA/blob/master/photo/3.jpg)
+
+### Connection to MCU
+MCU has 3,3V supply and analog reference. All signals must be within this range. This is done using only burden resistors on current transformer (100 Ohm), and voltage divider on voltage transformers (220 Ohm, 2.2 kOhm).
+DC offset circuit is made from two 10k resistors and a 100uF capacitor.
+
+All white-color wires are "common", orange are phase 1, green phase 2 and blue phase 3
+
+Simplest circuit possible...Electronics engineers would not like it...
+
+
