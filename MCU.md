@@ -7,7 +7,7 @@ It handles it very slow.
 
 Mine implementation uses MCU [DMA](https://en.wikipedia.org/wiki/DMA) feature to collect data from ADC.
 
-I've chosen [STM32F072RB Nucleo board](http://www.st.com/web/catalog/tools/FM116/CL1620/SC959/SS1532/LN1847/PF260003) just because I have one on my desk and it cost me nothing :)
+I've chosen [STM32F072RB Nucleo board](http://www.st.com/web/catalog/tools/FM116/CL1620/SC959/SS1532/LN1847/PF260003) just because I had one on my desk and it cost me nothing :)
 I've got one for free from polish STmicroelectronics representative.
 
 It is low-end of ST MCUs but it's quite fast (48Mhz), have 12-bit ADC and just sufficient RAM - 16 Kb.
