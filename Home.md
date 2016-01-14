@@ -13,7 +13,5 @@ As simple as it can be...
 I have some years of experience on systems integration. It's built with minimum code, but various tools. 
 It can be interesting project for You as it show how to "connect things easily".
 
-## Is it "complete and customizable system"?
-No. It just solves "my problem".  
 
 [[Documentation]]
