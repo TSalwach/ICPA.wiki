@@ -29,6 +29,7 @@ MCU has 3,3V supply and analog reference. All signals must be within this range.
 DC offset circuit is made from two 10k resistors and a 100uF capacitor.
 
 At transformers all white-color wires are "common", orange are phase 1, green phase 2 and blue phase 3
+Be careful how You connect them to not mistake phases.
 
 Simplest circuit possible...Electronics engineer would not like it...
 
