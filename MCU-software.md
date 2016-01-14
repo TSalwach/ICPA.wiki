@@ -5,5 +5,6 @@ It outputs measurements as JSON object [(sample)](https://github.com/TSalwach/IC
 
 Line count between those tags is constant.
 
-Data is send via USART2 at 1000000 (1Mbit) baudrate
+Data is send via USART2 at 1000000 (1Mbit) baudrate every 5 seconds.
 
+So meter can be used without Raspberry Pi part. 
