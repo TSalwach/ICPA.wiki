@@ -2,13 +2,13 @@ Raspberry is fed with standard Raspbian distribution.
 You should start with configuring network as some packages must be installed.
 
 ### Install packages
-sudo apt-get update
-sudo apt-get install apache2 -y
-sudo apt-get install php5 libapache2-mod-php5 php5-sqlite -y
+`sudo apt-get update`
+`sudo apt-get install apache2 -y`
+`sudo apt-get install php5 libapache2-mod-php5 php5-sqlite -y`
 
 ### Disable console on serial port
 
-sudo systemctl disable serial-getty@ttyAMA0.service
+`sudo systemctl disable serial-getty@ttyAMA0.service`
 
 ### Enable fast UART 
 Add those to /boot/config.txt:
