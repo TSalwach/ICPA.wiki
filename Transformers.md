@@ -5,11 +5,13 @@ Normally it is not needed as they differ only slightly.
 
 ### Current
 I've bought a bucket of electronic junk on auction site ($5).
+Electronic energy meters junk.
 ![](https://github.com/TSalwach/ICPA/blob/master/photo/bucket.jpg)
 
 I literally cut off current transformers from one:
 ![](https://github.com/TSalwach/ICPA/blob/master/photo/ct_cutoff.jpg)
 
+But You can use any other.
 Choosing one You should check documentation for maximum current it can handle, and current ratio. 
 I don't have such data for mine, but after some experiments I've found correct value for burden resistors.
 It is very simple with use of oscilloscope.
