@@ -2,11 +2,9 @@
 ### Voltages and currents
 It's done here:
 
-`//transformers conversion factors 0,2,4 - current 1,3,5 - voltage)`
-
-`float FACTORS[6]={0.020, 0.211, 0.020, 0.211, 0.020, 0.211};`
-
-`//float FACTORS[6]={1, 1, 1, 1, 1, 1}; //for testing`
+    //transformers conversion factors 0,2,4 - current 1,3,5 - voltage)
+    float FACTORS[6]={0.020, 0.211, 0.020, 0.211, 0.020, 0.211};
+    //float FACTORS[6]={1, 1, 1, 1, 1, 1}; //for testing
 
 This factor is multiplied with ADC value (+-2048).
 It depends on transformers model and resistors used. 
@@ -34,11 +32,9 @@ You should:
 
 4. For resistive load there will be difference where current and voltage plots crossing zero. You need zero them out. Find them out from the chart (or JSON) - how many samples are in between.
 
-`//voltage to current phase offsets (in samples count between) - measured`
-
-`//int CT_PH[6]={0,0,0,0,0,0}; //for testing`
-
-`int CT_PH[6]={36,0,36,0,42,0};`
+    //voltage to current phase offsets (in samples count between) - measured
+    //int CT_PH[6]={0,0,0,0,0,0}; //for testing
+    int CT_PH[6]={36,0,36,0,42,0};
 
 If any of the CT_PH values is negative - like -40 for example (it shouldn't) you must set PH_OFS to 40.
 
