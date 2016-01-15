@@ -60,6 +60,7 @@ There is no other way than connecting every input to +3,3V and observe at which 
 
 ### Different clock derivatives
 All those need to be changed
+
     //power to energy conversion
     #define ENE_FACTOR ((0.32+AVG_PER*(0.04+0.0059)) / 3600000)
    
