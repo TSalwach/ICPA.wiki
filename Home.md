@@ -13,4 +13,4 @@ Not as simple as [emonPi](http://openenergymonitor.org/emon/modules/emonpi) for 
 It's built with minimum code, but various tools.  
 It can be an interesting project for You as it show how to "connect things easily".
 
-[[Documentation]]
+[[Features]] [[Docs]]
