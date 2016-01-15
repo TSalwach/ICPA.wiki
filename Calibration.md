@@ -31,6 +31,7 @@ You can observe plots, but on first run it is sufficient to do it roughly - usin
 Both transformers have phase shift. It doesn't affect RMS values, but it needs to be corrected to measure real power. We only see difference so we correct this as only current transformers have shift.
 
 You should:
+
 1. Uncomment zeros `{0,0,0,0,0,0};` 
 
 2. Connect resistive load 
