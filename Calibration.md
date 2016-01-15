@@ -32,7 +32,7 @@ You should:
 2. Connect resistive load 
 3. Observe plots 
 ![](https://github.com/TSalwach/ICPA/blob/master/screenshot/4.png)
-4. There will be difference where current and voltage plots crossing zero. You need to find out from the chart (or JSON) how many samples are in between.
+4. For resistive load there will be difference where current and voltage plots crossing zero. You need zero them out. Find them out from the chart (or JSON) - how many samples are in between.
 
 `//voltage to current phase offsets (in samples count between) - measured`
 `//int CT_PH[6]={0,0,0,0,0,0}; //for testing`
@@ -42,5 +42,5 @@ If any of the CT_PH values is negative - like -40 for example (it shouldn't) you
 `//equals minimum of CT_PH if there is one below 0`
 `#define PH_OFS 0`
 
-If anything is weird here double check transformers cabling.
+If anything is weird here double check transformers wires.
 
