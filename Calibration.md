@@ -1,6 +1,6 @@
 ## For STM32F072 NUCLEO board
 ### Voltages and currents
-It's done here:
+It's done in main.c file:
 
     //transformers conversion factors 0,2,4 - current 1,3,5 - voltage)
     float FACTORS[6]={0.020, 0.211, 0.020, 0.211, 0.020, 0.211};
