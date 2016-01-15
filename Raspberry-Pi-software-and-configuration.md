@@ -13,7 +13,7 @@ You should start with configuring network as some packages must be installed.
 `sudo systemctl disable serial-getty@ttyAMA0.service`
 
 Change /boot/cmdline.txt:
-Disable console - remove `console=ttyAMA0,115200 console=tty1
+Disable console - remove `console=ttyAMA0,115200 console=tty1`
 
 before:
 
