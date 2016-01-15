@@ -2,4 +2,4 @@
 
 [[Features]]
 
-[[Docs|Documentation]]
+[[Docs]]
