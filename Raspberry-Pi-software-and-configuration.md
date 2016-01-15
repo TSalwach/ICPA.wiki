@@ -36,6 +36,7 @@ Add those to /boot/config.txt:
 Add those lines to /etc/fstab:
 
 `tmpfs           /var/log/apache2   tmpfs   size=20M          0       0`
+
 `tmpfs           /icpa/tmp            tmpfs   size=40M          0       0 `
 
 
@@ -44,9 +45,11 @@ Add those lines to /etc/fstab:
 ### configure directory permissions
 
 `chown .www-data /icpa/data/stats`
+
 `chmod 775 /icpa/data/stats`
 
 `chown .www-data /icpa/tmp`
+
 `chmod 775 /icpa/data/tmp`
 
 
