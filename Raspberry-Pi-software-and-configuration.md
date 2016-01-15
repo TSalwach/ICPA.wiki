@@ -3,7 +3,9 @@ You should start with configuring network as some packages must be installed.
 
 ### Install packages
 `sudo apt-get update`
+
 `sudo apt-get install apache2 -y`
+
 `sudo apt-get install php5 libapache2-mod-php5 php5-sqlite -y`
 
 ### Disable console on serial port
@@ -14,6 +16,7 @@ You should start with configuring network as some packages must be installed.
 Add those to /boot/config.txt:
 
 `init_uart_clock=64000000`
+
 `init_uart_baud=1000000`
 
 Change /boot/cmdline.txt:
