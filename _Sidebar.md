@@ -1,2 +1,3 @@
 [[Home]]
-[[Documentation]]
+[[Features]]
+[[Docs|Documentation]]
