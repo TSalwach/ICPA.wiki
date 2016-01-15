@@ -12,13 +12,6 @@ You should start with configuring network as some packages must be installed.
 
 `sudo systemctl disable serial-getty@ttyAMA0.service`
 
-### Enable fast UART 
-Add those to /boot/config.txt:
-
-`init_uart_clock=64000000`
-
-`init_uart_baud=1000000`
-
 Change /boot/cmdline.txt:
 Disable console - remove `console=ttyAMA0,115200 console=tty1
 
@@ -30,6 +23,14 @@ after:
 
 `dwc_otg.lpm_enable=0 root=/dev/mmcblk0p2 rootfstype=ext4 elevator=deadline fsck.repair=yes rootwait`
 
+
+
+### Enable fast UART 
+Add those to /boot/config.txt:
+
+`init_uart_clock=64000000`
+
+`init_uart_baud=1000000`
 
 ### Reconfigure filesystem to avoid frequent writes 
 Add those lines to /etc/fstab:
