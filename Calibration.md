@@ -32,9 +32,13 @@ Both transformers have phase shift. It doesn't affect RMS values, but it needs t
 
 You should:
 1. Uncomment zeros `{0,0,0,0,0,0};` 
+
 2. Connect resistive load 
+
 3. Observe plots 
+
 ![](https://github.com/TSalwach/ICPA/blob/master/screenshot/4.png)
+
 4. For resistive load there will be difference where current and voltage plots crossing zero. You need zero them out. Find them out from the chart (or JSON) - how many samples are in between.
 
 `//voltage to current phase offsets (in samples count between) - measured`
