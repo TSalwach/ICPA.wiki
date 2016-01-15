@@ -1,12 +1,4 @@
-### Inputs sequence in DMA buffer
-Omit this if You are using STM32F072 NUCLEO board. 
-It is link between board pins and place in DMA buffer.
-There is no other way than connecting every input to +3,3V and observe at which output You see result.
-
-`//sequence of DMA channels for A0...A5 inputs`
-
-`unsigned char DMA_SEQ[6]={1,2,3,4,0,5};`
-
+## For STM32F072 NUCLEO board
 ### Voltages and currents
 It's done here:
 
@@ -56,3 +48,25 @@ If any of the CT_PH values is negative - like -40 for example (it shouldn't) you
 
 If anything is weird here double check transformers wires.
 
+## For other boards
+### Inputs sequence in DMA buffer
+Omit this if You are using STM32F072 NUCLEO board. 
+It is link between board pins and place in DMA buffer.
+There is no other way than connecting every input to +3,3V and observe at which output You see result.
+
+`//sequence of DMA channels for A0...A5 inputs`
+
+`unsigned char DMA_SEQ[6]={1,2,3,4,0,5};`
+
+### Different clock derivatives
+All those need to be changed
+>//power to energy conversion
+>#define ENE_FACTOR ((0.32+AVG_PER*(0.04+0.0059)) / 3600000)
+>
+>//samples per second on all channels ~ 166ksmps - all those measured
+>#define SAMPLES_PER_SECOND 27785
+>#define DEFAULT_SAMPLES_50HZ 555
+>#define DEFAULT_SAMPLES_50HZ_FLOAT 555.54
+>
+>//how many samples to collect roughly 2xDEFAULT_SAMPLES_50HZ
+>#define SAMPLES 1120
