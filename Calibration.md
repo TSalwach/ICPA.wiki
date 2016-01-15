@@ -1,5 +1,5 @@
 ### Inputs sequence in DMA buffer
-Omit this if You are using STM32F072 NUCLEO board. For others You must change this.
+Omit this if You are using STM32F072 NUCLEO board. 
 It is link between board pins and place in DMA buffer.
 There is no other way than connecting every input to +3,3V and observe at which output You see result.
 
