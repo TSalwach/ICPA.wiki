@@ -60,13 +60,13 @@ There is no other way than connecting every input to +3,3V and observe at which 
 
 ### Different clock derivatives
 All those need to be changed
->//power to energy conversion
->#define ENE_FACTOR ((0.32+AVG_PER*(0.04+0.0059)) / 3600000)
->
->//samples per second on all channels ~ 166ksmps - all those measured
->#define SAMPLES_PER_SECOND 27785
->#define DEFAULT_SAMPLES_50HZ 555
->#define DEFAULT_SAMPLES_50HZ_FLOAT 555.54
->
->//how many samples to collect roughly 2xDEFAULT_SAMPLES_50HZ
->#define SAMPLES 1120
+    //power to energy conversion
+    #define ENE_FACTOR ((0.32+AVG_PER*(0.04+0.0059)) / 3600000)
+   
+    //samples per second on all channels ~ 166ksmps - all those measured
+    #define SAMPLES_PER_SECOND 27785
+    #define DEFAULT_SAMPLES_50HZ 555
+    #define DEFAULT_SAMPLES_50HZ_FLOAT 555.54
+    
+    //how many samples to collect roughly 2xDEFAULT_SAMPLES_50HZ
+    #define SAMPLES 1120
