@@ -8,7 +8,7 @@ It collects realtime currents and voltages, then it analyzes it and sends measur
 
 ## Is it simple to build one?
 As simple as it can be...
-Not as simple as [emonPi](http://openenergymonitor.org/emon/modules/emonpi) for example
+Not as simple as [emonPi](http://openenergymonitor.org/emon/modules/emonpi) for example but offers far more.
 
 It's built with minimum code, but various tools.  
 It can be an interesting project for You as it show how to "connect things easily".
