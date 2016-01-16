@@ -1,4 +1,3 @@
-Electronic Energy Meter is not a new concept at all :)
 There are plenty of information on this topic, but if You like taking shortcuts please read:
 
 [Texas Instruments SLAA577G - Implementation of a Three-Phase Electronic Watt-Hour Meter](http://www.ti.com/lit/an/slaa577g/slaa577g.pdf)
@@ -15,3 +14,5 @@ Line count between those tags is constant.
 Data is send via USART2 at 1000000 (1Mbit) baudrate every 5 seconds.
 
 Meter can be used without Raspberry Pi part. 
+You can change baudrate in main.c to 115200 and debug it in Windows.
+
