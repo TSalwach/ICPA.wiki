@@ -35,3 +35,5 @@ From experience I know some things are simple in some environments. That's why c
 * 6 lines of Sed
 * 300 lines of PHP
 * 500 lines of JavaScript of which 450 are from customized examples
+
+[[Docs]]
