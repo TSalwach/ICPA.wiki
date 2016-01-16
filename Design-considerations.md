@@ -9,8 +9,11 @@ and found that is not something that I'm looking for.
 
 I wanted:
 * to collect all 3 phases currents and voltages simultaneously 
-* to make graphs 
+* to make AC waveform graphs 
 * 12-bit resolution
 * accuracy...as I plan to use only one device on whole home and like to see 1W difference on meter capable measuring some kWatts
 * reactive power with sign (indication of capacitive or inductive load)
 * to have frequency measurement like on [MainsFrequency.com](http://www.mainsfrequency.com/) - read the story behind that
+* to have whole system in my home network - without need of internet connection and cloud storage
+*** I love everything open and I wanted this project to be replicable **
+ 
