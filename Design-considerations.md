@@ -15,5 +15,5 @@ I wanted:
 * reactive power with sign (indication of capacitive or inductive load)
 * to have frequency measurement like on [MainsFrequency.com](http://www.mainsfrequency.com/) - read the story behind that
 * to have whole system in my home network - without need of internet connection and cloud storage
-* ** I love everything open and I wanted this project to be replicable **
+* **I love everything open and I wanted this project to be replicable**
  
