@@ -40,8 +40,10 @@ Add those lines to /etc/fstab:
 `tmpfs           /icpa/tmp            tmpfs   size=40M          0       0 `
 
 
-### copy files to /icpa
-### copy files to /var/www/html
+### Copy files to /icpa
+
+### Copy files to /var/www/html
+
 ### configure directory permissions
 
 `chown .www-data /icpa/data/stats`
@@ -53,7 +55,7 @@ Add those lines to /etc/fstab:
 `chmod 775 /icpa/data/tmp`
 
 
-## configure autorun after boot
+## Configure autorun after boot
 Add this line to /etc/rc.local - just below comments:
 
 `/icpa/bin/get_data`
