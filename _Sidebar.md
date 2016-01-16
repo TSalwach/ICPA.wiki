@@ -1,6 +1,7 @@
 ## [[Home]]
 ## [[Features]]
 ## [[Docs]]
+### [[Design considerations]]
 ### [[Hardware]]
  [[Transformers]]
  [[MCU]]
