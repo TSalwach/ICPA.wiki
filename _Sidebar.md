@@ -2,6 +2,8 @@
 ## [[Features]]
 ## [[Docs]]
 ### [[Hardware]]
+* [[Transformers]]
+* [[MCU]]
 ### [[MCU software]]
 ### [[Raspberry Pi software and configuration]]
 ### [[Data flow]]
