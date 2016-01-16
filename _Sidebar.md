@@ -1,8 +1,6 @@
-[[Home]]
-
-[[Features]]
-
-[[Docs]]
+## [[Home]]
+## [[Features]]
+## [[Docs]]
 ### [[Hardware]]
 ### [[MCU software]]
 ### [[Raspberry Pi software and configuration]]
