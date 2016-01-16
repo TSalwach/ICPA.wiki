@@ -3,15 +3,8 @@ I've got one some long time ago, it was counting time between pulses on energy m
 
 [[Design considerations]]
 
-![Current and Voltage plots](https://github.com/TSalwach/ICPA/blob/master/screenshot/4.png)
+![Current and Voltage plots](https://github.com/TSalwach/ICPA/blob/master/screenshot/anim.gif)
 
-![Current and Voltage plots](https://github.com/TSalwach/ICPA/blob/master/screenshot/1.png)
+[[Features]] 
 
-## Is it simple to build one?
-As simple as it can be...
-Not as simple as [emonPi](http://openenergymonitor.org/emon/modules/emonpi) for example but offers more.
-
-It's built with minimum code, but various tools.  
-It can be an interesting project for You as it show how to "connect things easily".
-
-[[Features]] [[Docs]]
+[[Docs]]
