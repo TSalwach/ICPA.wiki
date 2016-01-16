@@ -8,14 +8,16 @@ I've bought a bucket of electronic junk on auction site ($5).
 Electronic energy meters junk.
 ![](https://github.com/TSalwach/ICPA/blob/master/photo/bucket.jpg)
 
-I literally cut off current transformers from one:
+I literally cut off current transformers from this one:
 ![](https://github.com/TSalwach/ICPA/blob/master/photo/ct_cutoff.jpg)
 
-But You can use any other.
+But You can use any other. Read everything here [OpenEnergyMonitor building blocks](http://openenergymonitor.org/emon/buildingblocks)
 Choosing one You should check documentation for maximum current it can handle, and current ratio. 
 I don't have such data for mine, but after some experiments I've found correct value for burden resistors.
 It is very simple with use of oscilloscope.
-I was using this one - made from $30 [ST evaluation kit](http://www.st.com/web/catalog/tools/FM116/SC959/SS1532/PF259090)
+
+I was using DIY oscilloscope - made from $30 [ST evaluation kit](http://www.st.com/web/catalog/tools/FM116/SC959/SS1532/PF259090)
+
 [STM32F429 DISCO Oscilloscope](http://mikrocontroller.bplaced.net/wordpress/?page_id=3290)
 
 ![](https://github.com/TSalwach/ICPA/blob/master/photo/2.jpg)
@@ -31,6 +33,8 @@ DC offset circuit is made from two 10k resistors and a 100uF capacitor.
 At transformers all white-color wires are "common", orange are phase 1, green phase 2 and blue phase 3
 Be careful how You connect them to not mistake phases.
 
-Simplest circuit possible...Electronics engineer would not like it...
+Simplest circuit possible...maybe to simple, but it's safe and works for me. 
+
+For correct interfacing with MCU protection and etc. look at mentioned application note.
 
 ![](https://github.com/TSalwach/ICPA/blob/master/photo/4.jpg)
