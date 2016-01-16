@@ -1,7 +1,7 @@
 [[Hardware]]
 ## Transformers
 Unlike many commercial products this one measures voltages of all three phases. 
-Normally it is not needed as they differ only slightly. 
+Normally it is not needed as voltages differ only slightly and are shifted exactly 120 deg. in phase.
 
 ### Current
 I've bought a bucket of electronic junk on auction site ($5).
