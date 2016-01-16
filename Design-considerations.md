@@ -26,6 +26,7 @@ I choose readily worldwide available MCU board and Raspberry Pi as web server.
 
 I could choose some more capable MCU and integrate web server into one, but I don't made this project to make and sell hardware (cost per unit does not bother me at all). 
 Use of Raspberry will simplify things a lot and it is well documented and supported platform.
+Also that configuration made this project very portable / replicable. 
 
 I'm a software developer with an experience in systems integration. Whole career I connect one thing to another, electronics is just my hobby. 
 From experience I know some things are simple in some environments. That's why code of this project is divided into many blocks.
