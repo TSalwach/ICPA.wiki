@@ -38,3 +38,8 @@ Simplest circuit possible...maybe to simple, but it's safe and works for me.
 For correct interfacing with MCU protection and etc. look at mentioned application note.
 
 ![](https://github.com/TSalwach/ICPA/blob/master/photo/4.jpg)
+
+### Power supply
+Unlike standard energy meters this isn't supplied from the grid.  
+Use any 5V power supply to power up Raspberry Pi. 
+Circuit is well isolated from mains voltage.
