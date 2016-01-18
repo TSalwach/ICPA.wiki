@@ -24,6 +24,9 @@ I was using DIY oscilloscope - made from $30 [ST evaluation kit](http://www.st.c
 
 ### Voltage
 "Voltage" transformers were also from same bucket, but from three other meters. I've placed them in custom made box, and carefully connected mains voltage side. On secondary they have two windings each. I've connected to SELV one.
+Unfortunately mine introduce some distortion and I need to change them to some better ones. 
+[http://openenergymonitor.org/emon/buildingblocks/different-acac-power-adapters](http://openenergymonitor.org/emon/buildingblocks/different-acac-power-adapters)
+
 ![](https://github.com/TSalwach/ICPA/blob/master/photo/3.jpg)
 
 ### Connection to MCU
