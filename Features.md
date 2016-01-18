@@ -1,4 +1,4 @@
-### Zoomable power graph in time
+### Zoomable in time power graph
 ### Plots of raw data
 ### Realtime measurement of
 * RMS Voltages and currents on each phase
